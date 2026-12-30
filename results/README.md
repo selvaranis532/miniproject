@@ -6,7 +6,7 @@ This folder contains the evaluation results of the rice plant disease detection 
 
 | Model | Metric | Result |
 |---|---|---:|
-| EfficientNet-B0 | Validation Accuracy | 97.46% |
+| EfficientNet-B0 | Validation Accuracy | 93.16% |
 | YOLOv10n | mAP@50 | 74.3% |
 | LightGBM | Test Accuracy | 81.8% |
 
