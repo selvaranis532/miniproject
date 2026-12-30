@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env
+
+# Dataset and large files
+dataset/
+*.zip
+
+# Model weights
+*.pt
+*.pth
+*.h5
+
+# Temporary files
+.DS_Store
+Thumbs.db

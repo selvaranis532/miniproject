@@ -1,0 +1,4 @@
+Model,Metric,Value
+EfficientNet-B0,Validation Accuracy,93.10%
+YOLOv10n,mAP@50,74.3%
+LightGBM,Test Accuracy,81.8%

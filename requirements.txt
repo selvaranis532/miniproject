@@ -1,0 +1,15 @@
+torch
+torchvision
+ultralytics
+opencv-python
+numpy
+pandas
+matplotlib
+Pillow
+scikit-learn
+lightgbm
+shap
+segment-anything
+gradio
+kagglehub
+tqdm
